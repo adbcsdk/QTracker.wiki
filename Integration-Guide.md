@@ -26,19 +26,19 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 # Tracker 사용법
 
-## Tracker 초기화
+### Tracker 초기화
 
 앱 실행 시 아래의 코드를 1회 호출하여 SDK 를 초기화합니다.
 
 <pre>ADBCTracker.init(context);</pre>
 
-## 앱 실행 및 리텐션
+### 앱 실행 및 리텐션
 
 앱 실행 시 아래의 코드를 1회 호출하여 앱의 실행 및 리텐션을 트래킹합니다.
 
 <pre>ADBCTracker.init(context);</pre>
 
-## 커스텀 이벤트
+### 커스텀 이벤트
 
 트래킹 하고자 하는 시점에 아래의 코드를 호출하여 이벤트를 기록합니다.
 
