@@ -1,0 +1,43 @@
+# build.gradle 설정
+
+build.gradle 파일에 아래의 내용을 추가합니다.
+
+<Project script>
+<pre><code>allprojects {
+    repositories {
+        ...
+        maven {
+            url 'https://dl.bintray.com/adbcsdk/QTracker/'
+        }
+    }
+}
+</pre>
+
+<Module script>
+<pre><code>dependencies {
+    ...
+    implementation 'com.adbc.tracker:QTracker:1.0@aar'
+}</pre>
+
+# Proguard 설정
+
+<pre>-dontwarn com.adbc.tracker.** 
+-keep class com.adbc.tracker.** { *; }</pre>
+
+# Tracker 초기화
+
+앱 실행 시 아래의 코드를 1회 호출하여 SDK 를 초기화합니다.
+
+<pre>ADBCTracker.init(context);</pre>
+
+# 앱 실행 및 리텐션
+
+앱 실행 시 아래의 코드를 1회 호출하여 앱의 실행 및 리텐션을 트래킹합니다.
+
+<pre>ADBCTracker.init(context);</pre>
+
+# 앱 실행 및 리텐션
+
+트래킹 하고자 하는 시점에 아래의 코드를 호출하여 이벤트를 기록합니다.
+
+<pre>ADBCTracker.sendEvent(context, "임의의 이벤트명");</pre>
