@@ -28,6 +28,13 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 <pre>-dontwarn com.adbc.tracker.** 
 -keep class com.adbc.tracker.** { *; }</pre>
 
+# AndroidManifest.xml 설정
+
+<pre><code><meta-data
+    android:name="ADBCTrackerAppKey"
+    android:value="17190441" />
+</pre>
+
 # Tracker 사용법
 
 ### Tracker 초기화
