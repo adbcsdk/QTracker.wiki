@@ -45,7 +45,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 앱 실행 시 아래의 코드를 1회 호출하여 앱의 실행 및 리텐션을 트래킹합니다.
 
-<pre>ADBCTracker.init(context);</pre>
+<pre>ADBCTracker.sendOpen(context);</pre>
 
 ### 커스텀 이벤트
 
