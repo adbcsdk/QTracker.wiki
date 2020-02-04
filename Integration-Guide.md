@@ -10,8 +10,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
             url 'https://dl.bintray.com/adbcsdk/QTracker/'
         }
     }
-}
-</pre>
+}</code></pre>
 
 (Module script)
 <pre><code>dependencies {
@@ -21,7 +20,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
     implementation 'com.android.installreferrer:installreferrer:1.1.1'
     implementation 'com.adbc.tracker:QTracker:1.0@aar'
-}</pre>
+}</code></pre>
 
 # Proguard 설정
 
@@ -30,10 +29,9 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 # AndroidManifest.xml 설정
 
-<pre><code><meta-data
+<pre><code>"<meta-data
     android:name="ADBCTrackerAppKey"
-    android:value="17190441" />
-</pre>
+    android:value="17190441" /"></code></pre>
 
 # Tracker 사용법
 
