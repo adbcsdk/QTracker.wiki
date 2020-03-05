@@ -8,19 +8,19 @@
 
 # AndroidManifest.xml 설정
 
-<pre><code>&lt;application&gt;
+<pre><code>&lt;manifest&gt;
 ...
     &lt;uses-permission android:name="android.permission.INTERNET" /&gt;
     &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /&gt;
 ...
-&lt;/application&gt;
+&lt;manifest/&gt;
 </code>
 
-<code>&lt;manifest&gt;
+<code>&lt;application&gt;
 ...
     &lt;meta-data android:name="ADBCTrackerAppKey" android:value="발급받은 코드" /&gt;</code>
 ...
-&lt;/manifest&gt;
+&lt;/application&gt;
 </pre>
 
 # Tracker 사용법
