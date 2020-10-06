@@ -25,7 +25,10 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 # Proguard 설정
 
 <pre>-dontwarn com.adbc.tracker.** 
--keep class com.adbc.tracker.** { *; }</pre>
+-keep class com.adbc.tracker.** { *; }
+
+-dontwarn a.a.a.** 
+-keep class a.a.a.** { *; }</pre>
 
 # AndroidManifest.xml 설정
 
