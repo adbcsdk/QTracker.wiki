@@ -19,16 +19,13 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 
     implementation 'com.android.installreferrer:installreferrer:1.1.1'
-    implementation 'com.adbc.tracker:QTracker:1.5@aar'
+    implementation 'com.adbc.tracker:QTracker:1.6@aar'
 }</code></pre>
 
 # Proguard 설정
 
 <pre>-dontwarn com.adbc.tracker.** 
--keep class com.adbc.tracker.** { *; }
-
--dontwarn a.a.a.** 
--keep class a.a.a.** { *; }</pre>
+-keep class com.adbc.tracker.** { *; }</pre>
 
 # AndroidManifest.xml 설정
 
