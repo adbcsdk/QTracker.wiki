@@ -38,7 +38,7 @@ dependencies {
 
 2. MainActivity.java 파일을 열어 QTrackerPlugin 을 import 하고, configureFlutterEngine 메서드에
 QTrackerPlugin 클래스를 추가해줍니다.
-<pre><code>import import com.adbc.qtracker.QTrackerPlugin;
+<pre><code>import com.adbc.qtracker.QTrackerPlugin;
 ...
 @Override
 public void configureFlutterEngine(@NonNull FlutterEngine flutterEngine) {
