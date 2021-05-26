@@ -7,7 +7,11 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     repositories {
         ...
         maven {
-            url 'https://dl.bintray.com/adbcsdk/QTracker/'
+            url "http://repo.adbc.io:8081/repository/maven-public/"
+            credentials {
+                username 'adbc-public'
+                password 'adbc-public'
+            }
         }
     }
 }</code></pre>
@@ -19,7 +23,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 
     implementation 'com.android.installreferrer:installreferrer:1.1.1'
-    implementation 'com.adbc.tracker:QTracker:1.9@aar'
+    implementation 'com.adbc.tracker:qtracker:1.9@aar'
 }</code></pre>
 
 # Proguard 설정
