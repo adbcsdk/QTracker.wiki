@@ -7,11 +7,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     repositories {
         ...
         maven {
-            url "http://repo.adbc.io:8081/repository/maven-public/"
-            credentials {
-                username 'adbc-public'
-                password 'adbc-public'
-            }
+            url "http://repo.adbc.io:8081/repository/QTracker/"
         }
     }
 }</code></pre>
