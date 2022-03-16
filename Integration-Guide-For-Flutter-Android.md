@@ -60,9 +60,10 @@ GeneratedPluginRegistrant.registerWith(flutterEngine);
 
 # AndroidManifest.xml 설정
 
-<pre><code>&lt;uses-permission android:name="android.permission.INTERNET" /&gt;
+안드로이드 12버전 이상에서 ADID 수집을 위하여 아래의 퍼미션을 추가해주세요 (필수)
+<pre><code>&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;</code></pre>
 
-&lt;meta-data
+<pre><code>&lt;meta-data
     android:name="ADBCTrackerAppKey"
     android:value="발급받은 코드" /&gt;</code></pre>
 
