@@ -6,22 +6,19 @@
 ※ Plugins/Android 폴더에 추가된 aar 파일 중 최신버전을 사용중이시면 해당 버전으로 교체해주세요.
 </pre>
 
+# Proguard 설정
+
+<pre>-dontwarn com.adbc.tracker.** 
+-keep class com.adbc.tracker.** { *; }</pre>
+
 # AndroidManifest.xml 설정
 
-<pre><code>&lt;manifest&gt;
-...
-    &lt;uses-permission android:name="android.permission.INTERNET" /&gt;
-    &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /&gt;
-...
-&lt;manifest/&gt;
-</code>
+안드로이드 12버전 이상에서 ADID 수집을 위하여 아래의 퍼미션을 추가해주세요 (필수)
+<pre><code>&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;</code></pre>
 
-<code>&lt;application&gt;
-...
-    &lt;meta-data android:name="ADBCTrackerAppKey" android:value="발급받은 코드" /&gt;</code>
-...
-&lt;/application&gt;
-</pre>
+<pre><code>&lt;meta-data
+    android:name="ADBCTrackerAppKey"
+    android:value="발급받은 코드" /&gt;</code></pre>
 
 # Tracker 사용법
 
