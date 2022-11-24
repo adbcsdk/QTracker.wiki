@@ -50,8 +50,23 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 <pre>ADBCTracker.sendOpen(context);</pre>
 
+### 구매 이벤트
+
+구매 완료 시점에 아래의 코드를 호출하여 이벤트를 기록합니다.
+
+<pre>@ Params
+- Context context
+- int amount (수량)
+- int price (금액)
+- String productId (상품코드)</pre>
+
+<pre>ADBCTracker.sendPurchase(context, 1, 1000, "item001");</pre>
+
 ### 커스텀 이벤트
 
 트래킹 하고자 하는 시점에 아래의 코드를 호출하여 이벤트를 기록합니다.
 
-<pre>ADBCTracker.sendEvent(context, "임의의 이벤트명");</pre>
+<pre>@ Params
+- Context context
+- String eventName (임의의 이벤트명)</pre>
+<pre>ADBCTracker.sendEvent(context, "event");</pre>
