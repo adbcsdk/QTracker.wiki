@@ -31,7 +31,7 @@ dependencies {
 
 # 프로젝트에 Package,Module 파일 추가
 
-[QTrackerForReactNative](https://qtracker.co.kr/libs/QTrackerForRN.zip)
+[QTrackerForReactNative.zip](https://qtracker.co.kr/libs/QTrackerForRN.zip)
 
 1. 아래의 경로에 QTrackerModule.java, QTrackerPackage.java 파일을 복사합니다.
 
