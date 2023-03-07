@@ -31,6 +31,8 @@ dependencies {
 
 # 프로젝트에 Package,Module 파일 추가
 
+[QTrackerForFlutter.zip](https://qtracker.co.kr/libs/QTrackerForFlutter.zip)
+
 1. 아래의 경로에 QTrackerPlugin.java 파일을 복사합니다.
 
 
