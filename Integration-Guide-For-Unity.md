@@ -1,6 +1,9 @@
 # Tracker 사용법
 
 ### SDK import
+
+[QTrackerUnityPluginForAos](https://qtracker.co.kr/libs/QTrackerUnityPluginForAos_v1.0.zip)
+
 <pre>Assets -> Import Package -> Custom Package 를 통해 QTrackerUnityPluginForAos.unitypackage 를 import 합니다.
 
 ※ Plugins/Android 폴더에 추가된 aar 파일 중 최신버전을 사용중이시면 해당 버전으로 교체해주세요.
