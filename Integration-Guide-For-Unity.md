@@ -2,7 +2,7 @@
 
 ### SDK import
 
-[QTrackerUnityPluginForAos](https://qtracker.co.kr/libs/QTrackerUnityPluginForAos_v1.0.zip)
+[QTrackerUnityPluginForAos.zip](https://qtracker.co.kr/libs/QTrackerUnityPluginForAos_v1.0.zip)
 
 <pre>Assets -> Import Package -> Custom Package 를 통해 QTrackerUnityPluginForAos.unitypackage 를 import 합니다.
 
