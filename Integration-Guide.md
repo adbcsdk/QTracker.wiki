@@ -8,6 +8,8 @@ build.gradle 파일에 아래의 내용을 추가합니다.
         ...
         maven {
             url "http://repo.adbc.io:8081/repository/QTracker/"
+            // https 보안관련 에러가 발생하면 아래의 코드를 추가해주세요
+            // allowInsecureProtocol true
         }
     }
 }</code></pre>
