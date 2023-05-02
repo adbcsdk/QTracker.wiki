@@ -24,7 +24,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 (Module script)
 <pre><code>dependencies {
     ...
-    implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.2.50'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.6.0'
     implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.1"
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
     implementation 'com.android.installreferrer:installreferrer:2.2'
