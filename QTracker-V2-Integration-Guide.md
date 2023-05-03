@@ -5,6 +5,28 @@
  - init 함수에서 SDK 연동 여부를 점검하는 listener 가 추가되었습니다. ( optional )
 
 
+# APPCODE 발급
+[QTracker 홈페이지](https://qtracker.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
+
+
+# 앱 서명 키 지문 등록
+
+2.0 버전부터는 앱의 유효성 검증을 위해 앱 서명 키 지문 등록이 필요합니다.
+
+### 구글 플레이에 앱 서명 키가 등록된 경우
+플레이콘솔 > 앱 선택 > 앱 무결성 > 앱 서명 항목으로 이동하시면 인증서 지문을 확인하실 수 있습니다.
+
+### 앱 서명 키가 등록되지 않은 경우
+
+- debug.keystore<br>
+<code>keytool -v -list -alias androiddebugkey -keystore debug.keystore -storepass android -keypass android</code>
+
+- release keystore<br>
+<code>keytool -v -list -alias {release key alias} -keystore {release key path / key}</code><br>
+명령어를 입력하면 아래와 같이 패스워드를 입력하는 프롬프트가 출력됩니다.<br>
+<code>Enter keystore password :</code>
+
+
 # build.gradle 설정
 
 build.gradle 파일에 아래의 내용을 추가합니다.
@@ -14,7 +36,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     repositories {
         ...
         maven {
-            url "http://repo.adbc.io:8081/repository/QTracker/"
+            url "https://repo.adbc.io:8081/repository/QTracker/"
             // https 보안관련 에러가 발생하면 아래의 코드를 추가해주세요
             // allowInsecureProtocol true
         }
@@ -32,6 +54,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'com.adbc.tracker:qtracker:2.0@aar'
 }</code></pre>
 
+
 # Proguard 설정
 
 <pre>-dontwarn com.adbc.tracker.** 
@@ -45,6 +68,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     android:value="발급받은 코드" /&gt;
     ...
 &lt;/application&gt;</code></pre>
+
 
 # Tracker 사용법
 
