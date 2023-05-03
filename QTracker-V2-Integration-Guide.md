@@ -8,15 +8,20 @@
 # APPCODE 발급
 [QTracker 홈페이지](https://qtracker.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
 
+<img src="https://user-images.githubusercontent.com/51183685/235825416-03a2ac30-b3fe-4396-9afc-118c5b70063d.png" width="75%" />
+
 
 # 앱 서명 키 지문 등록
 
-2.0 버전부터는 앱의 유효성 검증을 위해 앱 서명 키 지문 등록이 필요합니다.
+2.0 버전부터는 앱의 유효성 검증을 위해 앱 서명 키 SHA-256 인증서 지문 등록이 필요합니다.<br>
+내부 유효성 검증을 위해 반드시 'SHA-256' 지문으로 등록해주셔야 합니다.
 
-### 구글 플레이에 앱 서명 키가 등록된 경우
+### 1. 구글 플레이에 앱 서명 키가 등록된 경우
 플레이콘솔 > 앱 선택 > 앱 무결성 > 앱 서명 항목으로 이동하시면 인증서 지문을 확인하실 수 있습니다.
 
-### 앱 서명 키가 등록되지 않은 경우
+<img src="https://user-images.githubusercontent.com/51183685/235825610-2472ad83-4b26-4847-b79b-1382b4804cad.png" width="75%" />
+
+### 2. 앱 서명 키가 등록되지 않은 경우
 
 - debug.keystore<br>
 <code>keytool -v -list -alias androiddebugkey -keystore debug.keystore -storepass android -keypass android</code>
@@ -25,6 +30,8 @@
 <code>keytool -v -list -alias {release key alias} -keystore {release key path / key}</code><br>
 명령어를 입력하면 아래와 같이 패스워드를 입력하는 프롬프트가 출력됩니다.<br>
 <code>Enter keystore password :</code>
+
+<img src="https://user-images.githubusercontent.com/51183685/235825666-93a57a53-4ec4-4cb9-856f-5313d924bbff.png" width="75%" />
 
 
 # build.gradle 설정
