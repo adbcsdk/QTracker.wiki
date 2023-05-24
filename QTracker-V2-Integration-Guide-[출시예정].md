@@ -4,13 +4,6 @@
  - 사용하는 외부 라이브러리가 변경되었습니다.
  - init 함수에서 SDK 연동 여부를 점검하는 listener 가 추가되었습니다. ( optional )
 
-
-# APPCODE 발급
-[QTracker 홈페이지](https://qtracker.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
-
-<img src="https://user-images.githubusercontent.com/51183685/235825416-03a2ac30-b3fe-4396-9afc-118c5b70063d.png" width="75%" />
-
-
 # 앱 서명 키 지문 등록
 
 2.0 버전부터는 앱의 유효성 검증을 위해 앱 서명 키 SHA-256 인증서 지문 등록이 필요합니다.<br>
@@ -33,6 +26,15 @@
 
 <img src="https://user-images.githubusercontent.com/51183685/235825666-93a57a53-4ec4-4cb9-856f-5313d924bbff.png" width="75%" />
 
+
+# APPCODE 발급
+[ADBC 홈페이지](https://adbc.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
+
+1. ADBC 홈페이지 로그인 후 앱 등록
+<img src="https://github.com/adbcsdk/QTracker/assets/51183685/f7371d3d-638a-4036-b189-d011bb62a25b" width="75%" />
+
+2. 앱이름, 패키지명 및 앱 서명 키 지문 등록
+<img src="https://github.com/adbcsdk/QTracker/assets/51183685/91a7cb8a-1abf-414c-a533-97905c7022ba" width="75%" />
 
 # build.gradle 설정
 
