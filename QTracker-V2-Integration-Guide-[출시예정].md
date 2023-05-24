@@ -34,6 +34,7 @@
 <img src="https://github.com/adbcsdk/QTracker/assets/51183685/f7371d3d-638a-4036-b189-d011bb62a25b" width="75%" />
 
 2. 앱이름, 패키지명 및 앱 서명 키 지문 등록
+ ( 디버그 키와 과 배포 키가 다를 수 있으므로 사용하시는 키에 대한 지문을 모두 등록해주세요 )
 <img src="https://github.com/adbcsdk/QTracker/assets/51183685/91a7cb8a-1abf-414c-a533-97905c7022ba" width="75%" />
 
 # build.gradle 설정
