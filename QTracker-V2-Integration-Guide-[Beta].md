@@ -5,7 +5,7 @@
  - 사용하는 외부 라이브러리가 변경되었습니다.
  - init 함수에서 SDK 연동 여부를 점검하는 listener 가 추가되었습니다. ( optional )
 <br><br>
-( QTracker 1.x 버전과 'ADBCTrackerAppKey'가 호환되지 않습니다. <br> 1.x 버전을 사용중인 매체에서는 ADBC 홈페이지를 통해 새로 앱을 등록해야 합니다. )
+( QTracker 1.x 버전과 'ADBCTrackerAppKey'가 호환되지 않습니다. <br> 1.x 버전을 사용중인 매체에서는 ADBC 홈페이지를 통해 새로 앱을 등록해주셔야 하며, 등록 시 앱키가 변경됩니다. )
 
 # APPCODE 발급
 [ADBC 홈페이지](https://adbc.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
