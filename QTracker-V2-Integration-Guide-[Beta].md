@@ -7,8 +7,8 @@
 <br><br>
 ( QTracker 1.x 버전과 'ADBCTrackerAppKey'가 호환되지 않습니다. <br> 1.x 버전을 사용중인 매체에서는 ADBC 홈페이지를 통해 새로 앱을 등록해주셔야 하며, 등록 시 앱키가 변경됩니다. )
 
-# APPCODE 발급
-[ADBC 홈페이지](https://adbc.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
+# App Key 발급
+[ADBC 홈페이지](https://adbc.co.kr/) 에서 App Key 를 발급받을 수 있습니다.
 
 1. ADBC 홈페이지 로그인 후 앱 등록
 <img src="https://github.com/adbcsdk/QTracker/assets/51183685/f7371d3d-638a-4036-b189-d011bb62a25b" width="75%" />
