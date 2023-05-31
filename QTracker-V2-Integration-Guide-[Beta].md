@@ -6,6 +6,17 @@
 <br><br>
 ( QTracker 1.x 버전과 'ADBCTrackerAppKey'가 호환되지 않습니다. <br> 1.x 버전을 사용중인 매체에서는 ADBC 홈페이지를 통해 새로 앱을 등록해야 합니다. )
 
+# APPCODE 발급
+[ADBC 홈페이지](https://adbc.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
+
+1. ADBC 홈페이지 로그인 후 앱 등록
+<img src="https://github.com/adbcsdk/QTracker/assets/51183685/f7371d3d-638a-4036-b189-d011bb62a25b" width="75%" />
+
+2. 앱이름, 패키지명 및 앱 서명 키 지문 등록<br>
+ 앱 서명 키 지문에 대해서는 [아래](#앱-서명-키-지문-등록) 항목을 확인해주세요.  <br>
+ ( 디버그 키와 과 배포 키가 다를 수 있으므로 사용하시는 키에 대한 지문을 모두 등록해주세요 )
+<img src="https://github.com/adbcsdk/QTracker/assets/51183685/91a7cb8a-1abf-414c-a533-97905c7022ba" width="75%" />
+
 # 앱 서명 키 지문 등록
 
 2.0 버전부터는 앱의 유효성 검증을 위해 앱 서명 키 SHA-256 인증서 지문 등록이 필요합니다.<br>
@@ -28,16 +39,6 @@
 
 <img src="https://user-images.githubusercontent.com/51183685/235825666-93a57a53-4ec4-4cb9-856f-5313d924bbff.png" width="75%" />
 
-
-# APPCODE 발급
-[ADBC 홈페이지](https://adbc.co.kr/) 에서 APPCODE 를 발급받을 수 있습니다.
-
-1. ADBC 홈페이지 로그인 후 앱 등록
-<img src="https://github.com/adbcsdk/QTracker/assets/51183685/f7371d3d-638a-4036-b189-d011bb62a25b" width="75%" />
-
-2. 앱이름, 패키지명 및 앱 서명 키 지문 등록
- ( 디버그 키와 과 배포 키가 다를 수 있으므로 사용하시는 키에 대한 지문을 모두 등록해주세요 )
-<img src="https://github.com/adbcsdk/QTracker/assets/51183685/91a7cb8a-1abf-414c-a533-97905c7022ba" width="75%" />
 
 # build.gradle 설정
 
