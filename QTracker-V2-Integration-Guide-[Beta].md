@@ -65,7 +65,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
     implementation 'com.android.installreferrer:installreferrer:2.2'
 
-    implementation 'com.adbc.tracker:qtracker:2.0@aar'
+    implementation 'com.adbc.tracker:qtracker:2.1@aar'
 }</code></pre>
 
 
@@ -120,3 +120,15 @@ ADBCTracker.init(context, listener);</pre>
 - Context context
 - String eventName (임의의 이벤트명)</pre>
 <pre>ADBCTracker.sendEvent(context, "event");</pre>
+
+### 전환 이벤트
+
+큐트래커는 기본적으로 광고참여를 통한 앱 설치를 전환으로 체크하고 있습니다.<br>
+설치가 아닌 별도의 이벤트를 전환으로 체크하고자 하시는 경우 아래의 코드를 호출하여 이벤트를 기록합니다.<br>
+(전환으로 체크하실 이벤트명을 미리 공유해주셔야 합니다.)
+
+<pre>@ Params
+- Context context
+- String eventName (임의의 이벤트명)
+- String uid (전환 검증을 위한 uid)</pre>
+<pre>ADBCTracker.sendConversion(context, "event", "uid");</pre>
