@@ -75,7 +75,11 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 -keep class com.adbc.tracker.** { *; }</pre>
 
 # AndroidManifest.xml 설정
-<pre><code>&lt;application&gt;
+
+안드로이드 12버전 이상에서 ADID 수집을 위하여 "com.google.android.gms.permission.AD_ID" 퍼미션을 추가해주세요
+
+<pre><code>&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;
+&lt;application&gt;
     ...
     &lt;meta-data
     android:name="ADBCTrackerAppKey"
