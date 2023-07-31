@@ -27,3 +27,7 @@ packages.add(new QTrackerPackage());
 
 3. QTrackerUtil.js 파일을 프로젝트로 복사한 후 사용하고자 하는 화면에 import 합니다.
 <pre><code>import QTracker from './QTrackerUtil';</code></pre>
+
+4. import 한 QTracker 통해 필요한 기능을 요청합니다.
+<pre><code>QTracker.init();
+QTracker.sendEvent("evt");</code></pre>
