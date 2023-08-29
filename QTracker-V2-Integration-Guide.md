@@ -65,7 +65,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
     implementation 'com.android.installreferrer:installreferrer:2.2'
 
-    implementation 'com.adbc.tracker:qtracker:2.1@aar'
+    implementation 'com.adbc.tracker:qtracker:2.2@aar'
 }</code></pre>
 
 
