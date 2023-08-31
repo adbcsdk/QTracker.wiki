@@ -10,7 +10,7 @@ File > Player Settings > Publishing Settings 에서 아래의 항목을 체크�
 
 ### SDK import
 아래의 기본 가이드를 따라 AppKey 발급 및 build.gradle, AndroidManifest, Proguard 파일에 내용을 추가합니다.<br>
-[Integration Guide For Android Native V2](https://github.com/adbcsdk/QTracker/wiki/QTracker-V2-Integration-Guide-%5BBeta%5D)
+[Integration Guide For Android Native V2](https://github.com/adbcsdk/QTracker/wiki/QTracker-V2-Integration-Guide)
 
 ### Plugin 및 Sample
 QTracker Custom Plugin 및 사용법에 대한 sample 은 아래 링크에서 다운로드 받아 확인해주세요.<br>
