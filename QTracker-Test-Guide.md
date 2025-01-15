@@ -5,12 +5,11 @@
 ### 플레이스토어 배포
 
 <pre>QTracker는 설치 및 이벤트의 추적을 위해 구글의 InstallReferrer 를 사용하고 있습니다.
-트래킹 url 을 통한 InstallReferrer의 사용을 위해 QTracker SDK가 탑재 된 버전을 구글 플레이스토어에 공개베타 테스트 버전으로
-업로드 해야합니다.</pre>
+트래킹 url 을 통한 InstallReferrer의 사용을 위해 QTracker SDK가 탑재 된 버전을 구글 플레이스토어에 테스트 버전으로 업로드 해야합니다.</pre>
 
 ### 테스트 url 공유
 
-<pre>공개베타 테스트의 심사가 완료되어 배포가 진행된 후 테스트 참여 url 을 공유해주세요.</pre>
+<pre>테스트 버전의 심사가 완료되어 배포가 진행된 후 테스트 참여 url 을 공유해주세요.</pre>
 
 ### 테스트 항목 공유
 
