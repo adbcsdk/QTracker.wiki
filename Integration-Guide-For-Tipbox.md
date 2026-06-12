@@ -40,7 +40,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
         android:name="ADBCTrackerAppKey"
         android:value="발급받은 코드" /&gt;
     ....
-    &lt;/application&gt;</code></pre>
+&lt;/application&gt;</code></pre>
 
 # Tracker 사용법
 
