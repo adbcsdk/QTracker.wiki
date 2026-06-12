@@ -34,9 +34,13 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 안드로이드 12버전 이상에서 ADID 수집을 위하여 아래의 퍼미션을 추가해주세요 (필수)
 <pre><code>&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;</code></pre>
 
-<pre><code>&lt;meta-data
-    android:name="ADBCTrackerAppKey"
-    android:value="발급받은 코드" /&gt;</code></pre>
+<pre><code>&lt;application&gt;
+    ...
+    &lt;meta-data
+        android:name="ADBCTrackerAppKey"
+        android:value="발급받은 코드" /&gt;
+    ....
+    &lt;/application&gt;</code></pre>
 
 # Tracker 사용법
 
